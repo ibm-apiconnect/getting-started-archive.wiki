@@ -1,4 +1,8 @@
-```
+Source in WP of page http://developer.ibm.com/apiconnect/getting-started/create-your-api/.
+
+## HTML
+
+```html
 <div class="page-nav">
     <div class="pn-columns pn-grid-listing">
         <a href="http://developer.ibm.com/apiconnect/getting-started/create-your-api/" class="pn-col-6-2 active create" title="Create Your API">Create Your API</a>
@@ -114,4 +118,350 @@ Express server listening on http://127.0.0.1:9000</pre>
 
     <a href="#0" class="back-to-top">Top</a>
 </div>
+```
+
+## CSS
+
+```css
+/* Page Nav */
+.page-nav {
+  	overflow: hidden;
+  	margin: 0 auto;
+  	max-width: 920px;
+  	margin-top: 40px;
+  	padding: 0 20px;
+}
+
+.page-nav a.active { 
+  	color: #fff;
+  	background-color: #4b68fa;
+}
+
+.create, .run, .publish {
+  	width: 100%;
+  	font-size: 16px;
+ 	padding: 14px;
+  	text-align: center;
+  	color: #4b68fa;
+  	background-color: rgba(255, 255, 255, 0);
+    border: 1px solid #4b68fa;
+ 	transition: background 0.2s ease-in-out;
+    -webkit-transition: background 0.2s ease-in-out;
+    -moz-transition: background 0.2s ease-in-out;
+    -o-transition: background 0.2s ease-in-out;
+}
+
+.create:hover, .run:hover, .publish:hover {
+  	text-decoration: none;
+ 	color: #fff;
+  	background-color: #4b68fa;
+}
+
+/* Links */
+a.links {
+ 	font-weight: 500;
+  	transition: color 0.1s ease-in-out;
+    -webkit-transition: color 0.1s ease-in-out;
+    -moz-transition: color 0.1s ease-in-out;
+    -o-transition: color 0.1s ease-in-out;
+}
+
+a.links:hover {
+ 	text-decoration: underline; 
+  	color: #8196fc;
+}
+
+/* Circle Icons */
+.circle {
+  	position: relative;
+  	top: 46px;
+  	right: 40px;
+	margin-left: 20px;
+	width: 60px;
+  	height: 60px;
+  	border-radius: 60px;
+  	border: 2px solid #4b68fa;
+  	background-color: #6f86fb;
+}
+
+.download-icon {
+ 	position: absolute;
+  	top: 16px;
+  	left: 19px;
+  	width: 20px;
+  	height: 23px;
+}
+
+.project-icon {
+ 	position: absolute;
+  	top: 16px;
+  	left: 15px;
+  	width: 28px;
+  	height: 22px;
+}
+
+.launch-icon {
+ 	position: absolute;
+  	top: 14px;
+  	left: 14px;
+  	width: 28px;
+  	height: 22px;
+}
+
+.play-icon {
+ 	position: absolute;
+  	top: 16px;
+  	left: 22px;
+  	width: 17px;
+  	height: 22px;
+}
+
+.publish-icon {
+ 	position: absolute;
+  	top: 16px;
+  	left: 14px;
+  	width: 30px;
+  	height: 21px;
+}
+
+.explore-icon {
+ 	position: absolute;
+  	top: 14px;
+  	left: 14px;
+  	width: 28px;
+}
+
+/* Content */
+.getting-started {
+  	margin: 0 auto;
+  	max-width: 920px;
+  	margin-bottom: 40px;
+  	padding: 0 20px;
+}
+
+.emphasis {
+ 	font-weight: 600;
+}
+
+.upper-case {
+	text-transform: uppercase;  
+}
+
+.instruction-section {
+  	position: relative;
+  	margin: 0 auto;
+  	overflow: hidden;
+}
+
+.instruction {
+  	padding-left: 20px;
+}
+
+.content-section {
+ 	margin-left: 60px; 
+}
+
+.content-section h4 {
+ 	font-size: 16px;
+  	font-weight: 500;
+}
+
+.content-section ul {
+	line-height: 1.8em;  
+}
+
+.content-section li {
+ 	list-style-type: square;
+    list-style-position: outside;
+}
+
+.content-section .nested-list {
+ 	margin-bottom: 20px; 
+}
+
+.content-section .nested-list li {
+    list-style-type: circle;
+}
+
+.instruction-header {
+  	font-size: 20px;
+  	font-weight: 500;
+  	color: #42465b;
+  	padding: 0;
+}
+
+.instruction-list ul {
+	margin-bottom: 0;  
+}
+
+.prereq-content {
+ 	margin-bottom: 30px; 
+}
+
+.prereq-content h5 {
+ 	font-size: 14px;
+  	font-weight: 600;
+}
+
+.divider {
+ 	width: 100%;
+  	height: 1px;
+  	background: #e4e5ed;
+  	margin-top: 30px;
+  	margin-bottom: 30px;
+}
+
+
+/* Screenshots */
+.screenshot {
+  	margin-bottom: 14px;  
+}
+
+.api-designer-screen {
+ 	width: 580px;
+  	height: 248px;
+}
+
+.api-designer-msg-screen {
+ 	width: 264px;
+  	height: 76px;
+}
+
+.apic-tile {
+ 	width: 150px;
+  	height: 162px;
+}
+
+.create-manage-screen {
+ 	width: 554px;
+  	height: 196px;
+}
+
+.explore-icon-screen {
+  	position: relative;
+ 	width: 100px;
+  	height: 39px;
+  	top: 14px;
+  	left: 4px;
+}
+
+/* Code Snippet */
+.code-snippet {
+ 	display: block;
+  	padding: 16px;
+  	margin-bottom: 20px;
+  	background-color: #f6f7ff;
+  	border: 1px solid #e4e5ed;
+}
+
+code {
+ 	display: inline-block;
+    padding: 0 4px;
+  	font-size: 14px;
+    border: 1px solid #e4e5ed;
+    -webkit-border-radius: 2px;
+    border-radius: 2px;
+    background: #f6f7ff; 
+}
+
+pre {
+    font-family: "Source Code Pro", Monaco, "Andale Mono", "Courier New", Courier, monospace;
+    background: none;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 0;
+  	padding: 0;
+    max-width: 100%;
+    overflow: auto;
+}
+
+.code-command {
+  	display: block;
+  	font-weight: 500;
+  	color: #42465b;
+}
+
+.prompt {
+ 	color: #5596e6; 
+}
+
+.input {
+  	color: #5aa700;
+}	
+
+.secondary-info {
+	color: #8a8fa7;  
+}
+
+/* Back to top */
+.back-to-top {
+  	display: inline-block;
+  	width: 50px;
+  	height: 50px;
+  	position: fixed;
+  	bottom: 80px;
+  	right: 20px;
+  	overflow: hidden;
+  	text-indent: 100%;
+  	white-space: nowrap;
+  	background: rgba(75, 104, 250, 0.8) url("http://developer.ibm.com/apiconnect/wp-content/uploads/sites/23/2014/03/up_arrow.png") no-repeat center 50%;
+  	background-size: 16px 11px;
+ 	border-radius: 50px;
+  	visibility: hidden;
+  	opacity: 0;
+  	transition: opacity .3s 0s, visibility 0s .3s;
+  	-webkit-transition: opacity .3s 0s, visibility 0s .3s;
+ 	-moz-transition: opacity .3s 0s, visibility 0s .3s;
+}
+
+.back-to-top.arrow-is-visible, .back-to-top.arrow-fade-out, .no-touch .back-to-top:hover {
+  	transition: opacity .3s 0s, visibility 0s 0s;
+  	-webkit-transition: opacity .3s 0s, visibility 0s 0s;
+  	-moz-transition: opacity .3s 0s, visibility 0s 0s;
+}
+
+.back-to-top.arrow-is-visible {
+  	visibility: visible;
+  	opacity: 1;
+}
+
+.back-to-top.arrow-fade-out {
+  	opacity: .5;
+}
+
+.no-touch .back-to-top:hover {
+  	background-color: #4b68fa;
+  	opacity: 1;
+}
+
+/* Pagination */
+
+.pagination {
+ 	margin: 0 auto;
+  	margin-top: 20px;
+  	height: 20px;
+	overflow: hidden;
+}
+
+.prev-link-text {
+ 	margin-left: 24px; 
+}
+
+.prev {
+ 	float: left; 
+  	font-weight: 500;
+  	background: url("http://developer.ibm.com/apiconnect/wp-content/uploads/sites/23/2016/03/arrow_prev.png") no-repeat left 50%;
+    background-size: 14px 14px;
+}
+
+.next-link-text {
+ 	margin-right: 24px; 
+}
+
+.next {
+ 	float: right;
+  	font-weight: 500;
+  	background: url("http://developer.ibm.com/apiconnect/wp-content/uploads/sites/23/2016/03/arrow_next.png") no-repeat right 50%;
+    background-size: 14px 14px;
+}
 ```
