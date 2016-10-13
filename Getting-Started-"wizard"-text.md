@@ -4,14 +4,11 @@
 | ------------- | ------------- |
 | Good morning Shavon. Start serving your data to API consumers in a matter of minutes.  | Hi, Shavon! Start serving your data to API consumers in a matter of minutes. <br/>Choose one of the following: Import an API, Design an API, or Create a Micro-service.   |
 | **Create an API Proxy**<br/>Define security, traffic management and other policies to safely expose internal services as API's.  Allow SOAP and other existing services to be invoked over REST.| TBD |
-| **Design an API** <br/>
-Create a new API definition that will expose and secure and existing SOAP or other service through a modern REST interface. | TBD |
-| **Create a Microservice**<br/>Break your existing monolithic application into smaller pieces. 
-Orchestrate various backend services.  Create services that interact with existing databases. | TBD |
+| **Design an API** <br/>Create a new API definition that will expose and secure and existing SOAP or other service through a modern REST interface. | TBD |
+| **Create a Microservice**<br/>Break your existing monolithic application into smaller pieces.  Orchestrate various backend services.  Create services that interact with existing databases. | TBD |
 | NEW PROJECT<br/>**Create an API Proxy**. | TBD |
 | Display name:<br/>Name:<br/>Project directory: <br/>Name of the directory in which to create the project. | TBD |
-| **You're off to a great start**<br/>
-Any projects you create through IBM API Connect developer toolkit will appear in this list. <br/> You can create more projects here as well. | TBD |
+| **You're off to a great start**<br/>Any projects you create through IBM API Connect developer toolkit will appear in this list. <br/> You can create more projects here as well. | TBD |
 | GETTING STARTED<br/>Create a new project completed. | TBD |
 | The IBM API Connect developer toolkit provides you with the capability to develop APIs and Micro-Services and publish them to IBM API Connect. | _Do we need this?_ |
 | **Lets create a new API**<br/>IBM API Connect developer toolkit provides many ways for you to create an API. For this example, we'll go ahead and create an API Proxy. | TBD |
