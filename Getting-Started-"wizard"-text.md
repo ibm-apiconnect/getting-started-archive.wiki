@@ -3,7 +3,7 @@
 <table>
 <thead>
 <tr>
-<th style="width: 100px;>Current text</th>
+<th style="width: 100px;">Current text</th>
 <th>Suggested changes</th>
 </tr>
 </thead>
