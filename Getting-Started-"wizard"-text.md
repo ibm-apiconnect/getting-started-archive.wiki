@@ -9,7 +9,7 @@
 </thead>
 <tbody>
 <tr>
-<td>Good morning Shavon. Start serving your data to API consumers in a matter of minutes.</td>
+<td>Good morning Shavon. <br/>Start serving your data to API consumers in a matter of minutes.</td>
 <td>Hi, Shavon! Start serving your data to API consumers in a matter of minutes. <br>Choose one of the following: 
 <ul>
 <li>
