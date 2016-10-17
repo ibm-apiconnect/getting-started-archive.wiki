@@ -4,13 +4,19 @@
 <thead>
 <tr>
 <th style="width: 100px;>Current text</th>
-<th style="width: 400px;">Suggested changes</th>
+<th>Suggested changes</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Good morning Shavon. Start serving your data to API consumers in a matter of minutes.</td>
-<td>Hi, Shavon! Start serving your data to API consumers in a matter of minutes. <br>Choose one of the following: Import an API, Design an API, or Create a Micro-service.</td>
+<td>Hi, Shavon! Start serving your data to API consumers in a matter of minutes. <br>Choose one of the following: 
+<ul>
+<li>
+Import an API
+</li><li>Design an API</li><li>Create a Micro-service.
+</li></ul>
+</td>
 </tr>
 <tr>
 <td>
