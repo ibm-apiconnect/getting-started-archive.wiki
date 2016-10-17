@@ -3,8 +3,8 @@
 <table>
 <thead>
 <tr>
-<th style="width: 300px;>Current text</th>
-<th style="width: 600px;">Suggested changes</th>
+<th style="width: 100px;>Current text</th>
+<th style="width: 400px;">Suggested changes</th>
 </tr>
 </thead>
 <tbody>
