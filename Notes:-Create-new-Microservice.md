@@ -24,10 +24,21 @@ Leave "in-memory db"
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/6bd95c28-83ff-4a0e-a48e-094fc70cee40/00000522.png)
 
-- Click **Models** > **Add**. Add "CoffeeShop" model.  Save.
-- Click **Properties** > **Add**.  Add "name" and "city" properties.  Save.
+### Click **Models** > **Add**. 
 
-Start the app.
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/ba88ffb4-7ef2-4eee-ae44-1b3158cab5fd/00000523.png)
+
+Add "CoffeeShop" model.  Save.
+
+### Click **Properties** > **Add**.  
+
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/c0c562ac-e653-4d81-8ff3-4a457f9f9719/00000524.png)
+
+Add "name" (required) and "city" properties.  Save.
+
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/ceebcc3e-7abd-4069-bb9d-e0a403e1a45e/00000525.png)
+
+### Start the app.
 
 Use the Explorer to add a record and then query/GET.
 
