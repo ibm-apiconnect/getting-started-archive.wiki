@@ -12,9 +12,18 @@ NOTE: This may take a while because its installing deps.
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/a65a6a38-cfc6-439f-b5cd-ef4828dff90a/00000519.png)
 
-- Click **Finished**
-- Click **Datasources** Click **Add**
-- Leave "in-memory db" Type name "gs-datasource". Explain that this is the connection to your data source.
+### Click **Datasources** then click **Add**
+
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/cde360b9-85f9-4e12-8900-2c5a776d88fe/00000520.png)
+
+Type name "gs-datasource". Explain that this is the connection to your data source.
+
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/4c23c299-0278-4846-a71e-01f8efb017ee/00000521.png)
+
+Leave "in-memory db"
+
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/6bd95c28-83ff-4a0e-a48e-094fc70cee40/00000522.png)
+
 - Click **Models** > **Add**. Add "CoffeeShop" model.  Save.
 - Click **Properties** > **Add**.  Add "name" and "city" properties.  Save.
 
