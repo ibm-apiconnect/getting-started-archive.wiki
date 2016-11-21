@@ -1,7 +1,10 @@
 Steps:
 
-- Click: Add > Create LB project.  Choose "empty server" 
+### Click: Add > Create LB project.
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/4ac5f21a-da69-4cb0-b3c9-6c3aef98717f/00000518.png)
+  Choose "empty server" 
 NOTE: This may take a while because its installing deps.
+
 - Fill out form
 - Click **Finished**
 - Click **Datasources** Click **Add**
