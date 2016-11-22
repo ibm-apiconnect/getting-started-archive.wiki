@@ -49,3 +49,7 @@ Click **Start** to run the app.
 Then click **Explore** to use the Explorer to add a record and then query/GET.
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/2efabfff-dd38-42eb-9316-c918fb6e84b0/00000527.png)
+
+Call POST operation to add a record.
+
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/cb24d286-4da8-4c4a-ad75-391c36bef93e/00000529.png)
