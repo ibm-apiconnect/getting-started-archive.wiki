@@ -62,4 +62,6 @@ Call GET operation to retrieve the records.
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/4c645cd5-4594-4861-a712-8f525d99ce51/00000532.png)
 
+After clicking **Call Operation**, scroll down to see the results.
+
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/a798e019-dba6-401b-812d-4f28d377dee6/00000534.png)
