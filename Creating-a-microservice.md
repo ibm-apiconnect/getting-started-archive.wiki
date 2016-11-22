@@ -1,7 +1,8 @@
 ### Create a new project
 
 A LoopBack project is a quick way to implement a microservice with Node.js.
-NOTE: You need to have internet access to follow this tutorial.
+
+**NOTE**: You need to have internet access to follow this tutorial.
 
 Click to open the projects pane.
 
