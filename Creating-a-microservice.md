@@ -1,3 +1,9 @@
+- [Create a new project]()
+- [Create a new data source]()
+- [Create a new model]()
+- [Add properties to the model]()
+- [Run the project and try out your API]()
+
 ### Create a new project
 
 A LoopBack project is a quick way to implement a microservice with Node.js.
@@ -47,13 +53,17 @@ Leave "in-memory db"
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/6bd95c28-83ff-4a0e-a48e-094fc70cee40/00000522.png)
 
-### Click **Models** > **Add**. 
+### Create a new model
+
+Click **Models** > **Add**. 
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/ba88ffb4-7ef2-4eee-ae44-1b3158cab5fd/00000523.png)
 
 Add "CoffeeShop" model.  Save: ![](http://content.screencast.com/users/RandMck/folders/Jing/media/1e8a2ae6-b82a-49e0-b5db-b73683a59ec0/00000531.png)
 
-### Click **Properties** > **Add**.  
+### Add properties to the model
+
+Click **Properties** > **Add**.  
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/c0c562ac-e653-4d81-8ff3-4a457f9f9719/00000524.png)
 
@@ -69,7 +79,7 @@ Set the data source to "gs-datasource".
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/6e76b578-cb57-416c-a326-02995548d6d5/00000526.png)
 
-### Start the app.
+### Run the project and try out your API
 
 Click **Start** to run the app.
 
