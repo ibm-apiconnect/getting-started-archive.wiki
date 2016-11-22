@@ -23,13 +23,19 @@ Choose **Create LoopBack Project**.
 - Click **Browse** and choose the directory in which to create the new project.
 - Click **Add**.
 
-API Designer will create a new LoopBack project for you.  It may take a little while because it's installing dependencies.
+API Designer will create a new LoopBack project for you.  It may take a little while because it's installing all your project's dependencies from npm.
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/a65a6a38-cfc6-439f-b5cd-ef4828dff90a/00000519.png)
 
-### Create a data source
+### Create a new data source
 
-Click **Datasources** then click **Add**
+A data source connects your microservice to a back-end data store such as a database, a SOAP service, or REST API.
+
+Click here to display all your data sources.  Of course, if you haven't created any data sources yet, you won't see any!
+
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/e9231d8e-9c73-41e4-9a5c-85810f1d2899/00000538.png)
+
+Click to add a new data source.
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/cde360b9-85f9-4e12-8900-2c5a776d88fe/00000520.png)
 
