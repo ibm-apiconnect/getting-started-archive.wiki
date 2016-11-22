@@ -1,8 +1,8 @@
-- [Create a new project]()
-- [Create a new data source]()
-- [Create a new model]()
-- [Add properties to the model]()
-- [Run the project and try out your API]()
+- [Create a new project](#create-a-new-project)
+- [Create a new data source](#create-a-new-data-source)
+- [Create a new model](#create-a-new-model)
+- [Add properties to the model](#add-properties-to-the-model)
+- [Run the project and try out your API](#run-the-project-and-try-out-your-api)
 
 ### Create a new project
 
