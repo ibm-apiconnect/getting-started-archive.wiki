@@ -1,13 +1,13 @@
-- [Create a new project](#create-a-new-project)
+- **[Create a new project](#create-a-new-project)**
 <br/>A LoopBack project (or "LoopBack app") is a Node.js application that automatically comes with a REST API.  It consists of models, data sources, and you can extend it further by adding Node.js application logic.  For more information see [LoopBack documentation](http://loopback.io/doc/en/lb2/).
-- [Create a new data source](#create-a-new-data-source)
+- **[Create a new data source](#create-a-new-data-source)**
 <br/>A data source connects a project to a back-end data store through connectors.  A project may have any number of data sources.  
-- [Create a new model](#create-a-new-model)
+- **[Create a new model](#create-a-new-model)**
 <br/>A LoopBack model represents a back-end data structure such as a database table.  
 A model is a JavaScript object with both Node and REST APIs.
-- [Add properties to the model](#add-properties-to-the-model)
+- **[Add properties to the model](#add-properties-to-the-model)**
 <br/>A model has one or more properties that represent data fields or records.
-- [Run the project and try out your API](#run-the-project-and-try-out-your-api)
+- **[Run the project and try out your API](#run-the-project-and-try-out-your-api)**
 <br/>You can run your project right in the API Designer and access it via the Microgateway.
 
 ### Create a new project
