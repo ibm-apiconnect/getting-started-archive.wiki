@@ -40,6 +40,10 @@ Add "name" (required) and "city" properties.
 
 Save.
 
+Set the data source to "gs-datasource".
+
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/4e40b6a4-178a-4eab-a7cb-6aabb4781ee2/00000530.png)
+
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/6e76b578-cb57-416c-a326-02995548d6d5/00000526.png)
 
 ### Start the app.
