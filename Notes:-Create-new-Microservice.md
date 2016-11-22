@@ -57,3 +57,9 @@ Then click **Explore** to use the Explorer to add a record and then query/GET.
 Call POST operation to add a record.
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/cb24d286-4da8-4c4a-ad75-391c36bef93e/00000529.png)
+
+Call GET operation to retrieve the records.
+
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/4c645cd5-4594-4861-a712-8f525d99ce51/00000532.png)
+
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/a798e019-dba6-401b-812d-4f28d377dee6/00000534.png)
