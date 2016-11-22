@@ -44,5 +44,8 @@ Save.
 
 ### Start the app.
 
-Use the Explorer to add a record and then query/GET.
+Click **Start** to run the app.
 
+Then click **Explore** to use the Explorer to add a record and then query/GET.
+
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/2efabfff-dd38-42eb-9316-c918fb6e84b0/00000527.png)
