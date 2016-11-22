@@ -34,9 +34,13 @@ Add "CoffeeShop" model.  Save.
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/c0c562ac-e653-4d81-8ff3-4a457f9f9719/00000524.png)
 
-Add "name" (required) and "city" properties.  Save.
+Add "name" (required) and "city" properties.  
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/ceebcc3e-7abd-4069-bb9d-e0a403e1a45e/00000525.png)
+
+Save.
+
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/6e76b578-cb57-416c-a326-02995548d6d5/00000526.png)
 
 ### Start the app.
 
