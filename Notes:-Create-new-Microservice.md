@@ -28,7 +28,7 @@ Leave "in-memory db"
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/ba88ffb4-7ef2-4eee-ae44-1b3158cab5fd/00000523.png)
 
-Add "CoffeeShop" model.  Save.
+Add "CoffeeShop" model.  Save: ![](http://content.screencast.com/users/RandMck/folders/Jing/media/1e8a2ae6-b82a-49e0-b5db-b73683a59ec0/00000531.png)
 
 ### Click **Properties** > **Add**.  
 
