@@ -5,9 +5,9 @@ A LoopBack project is a quick way to implement a microservice with Node.js.
 Click to open the projects pane:
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/47661bf6-dcd4-4012-89e3-88e1798a029c/00000535.png)
 
-Click to create a new project, then choose **Create LoopBack Project**.
+Click to create a new project: ![](http://content.screencast.com/users/RandMck/folders/Jing/media/49cd1820-9446-4242-b978-8cd3d0f7a1f7/00000537.png)
 
-Click: Add > Create LB project
+Then choose **Create LoopBack Project**.
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/4ac5f21a-da69-4cb0-b3c9-6c3aef98717f/00000518.png)
   Choose "empty server" 
