@@ -27,10 +27,9 @@ API Designer will create a new LoopBack project for you.  It may take a little w
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/a65a6a38-cfc6-439f-b5cd-ef4828dff90a/00000519.png)
 
+### Create a data source
 
-
-### Fill out form
-### Click **Datasources** then click **Add**
+Click **Datasources** then click **Add**
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/cde360b9-85f9-4e12-8900-2c5a776d88fe/00000520.png)
 
