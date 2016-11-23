@@ -75,17 +75,13 @@ Enter the model name.  Type "CoffeeShop" or a different name if you prefer.
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/63b08253-caa2-402a-a809-33d8edf99762/00000541.png)
 
-Choose the data source you just created.
+Connect the model to the data source you just created, "gs-datasource" or the name you provided.
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/d37b1aef-e6f0-4b8c-a2b2-ca6ec20679a4/00000542.png)
 
-Be sure to save your changes to the model.
-
-![](http://content.screencast.com/users/RandMck/folders/Jing/media/1e8a2ae6-b82a-49e0-b5db-b73683a59ec0/00000531.png)
-
 ### Add properties to the model
 
-Click **Properties** > **Add**.  
+Click to add some properties to your model.
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/c0c562ac-e653-4d81-8ff3-4a457f9f9719/00000524.png)
 
@@ -93,13 +89,15 @@ Add "name" (required) and "city" properties.
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/ceebcc3e-7abd-4069-bb9d-e0a403e1a45e/00000525.png)
 
+Be sure to save your changes to the model.
+
 Save.
 
-Set the data source to "gs-datasource".
-
-![](http://content.screencast.com/users/RandMck/folders/Jing/media/4e40b6a4-178a-4eab-a7cb-6aabb4781ee2/00000530.png)
-
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/6e76b578-cb57-416c-a326-02995548d6d5/00000526.png)
+
+Click to return to the Models view.
+
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/ecf0cf9a-ea78-4c69-bbb4-d090eda558b6/00000543.png)
 
 ### Run the project and try out your API
 
