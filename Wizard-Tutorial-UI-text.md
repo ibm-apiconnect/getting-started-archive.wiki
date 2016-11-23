@@ -1,7 +1,6 @@
 ## Help
 
-<div style="float: right;">
-<img style="float: right;" src="http://content.screencast.com/users/RandMck/folders/Jing/media/b32786c6-d0f9-4ac2-b395-5a12952b2428/00000554.png"></div>
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/b32786c6-d0f9-4ac2-b395-5a12952b2428/00000554.png)
 
 - **Live Help** - Got questions?  Issues?  Chat with a live support technician.
 - **Tutorials** - To get you started quickly, we'll lead you step-by-step through some of the key things you can do with API Designer.
