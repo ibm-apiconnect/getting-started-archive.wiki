@@ -57,15 +57,31 @@ Type a name for your data source.  Enter "gs-datasource" or use something else i
 
 For now, leave all the defaults here.  The "in-memory db" connector stores data in memory for development and testing.  Later, you can change this to MongoDB, MySQL, or [any LoopBack data source connector](http://loopback.io/doc/en/lb2/Connectors-reference.html). 
 
-![](http://content.screencast.com/users/RandMck/folders/Jing/media/6bd95c28-83ff-4a0e-a48e-094fc70cee40/00000522.png)
+Click to return to the Data Sources view.
+
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/a03a7cc4-4484-40cc-bfe3-c16376d98fa3/00000539.png)
 
 ### Create a new model
 
-Click **Models** > **Add**. 
+Click to display the Models view.
+
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/98208e17-d3e5-4edb-9ccd-eda6006c05b5/00000540.png)
+
+Click to add a new model.
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/ba88ffb4-7ef2-4eee-ae44-1b3158cab5fd/00000523.png)
 
-Add "CoffeeShop" model.  Save: ![](http://content.screencast.com/users/RandMck/folders/Jing/media/1e8a2ae6-b82a-49e0-b5db-b73683a59ec0/00000531.png)
+Enter the model name.  Type "CoffeeShop" or a different name if you prefer.  
+
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/63b08253-caa2-402a-a809-33d8edf99762/00000541.png)
+
+Choose the data source you just created.
+
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/d37b1aef-e6f0-4b8c-a2b2-ca6ec20679a4/00000542.png)
+
+Be sure to save your changes to the model.
+
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/1e8a2ae6-b82a-49e0-b5db-b73683a59ec0/00000531.png)
 
 ### Add properties to the model
 
