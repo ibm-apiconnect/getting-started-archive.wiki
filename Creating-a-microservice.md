@@ -106,9 +106,31 @@ Click to return to the Models view.
 
 ### Run the project and try out your API
 
-Click **Start** to run the app.
+Click to run the app.
 
-Then click **Explore** to use the Explorer to add a record and then query/GET.
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/cec33edf-0a9f-4a06-b727-b6975dfcca0e/00000544.png)
+
+API Designer runs your application project and the Micro gateway locally.  
+
+To see the live logs, click here.
+
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/23ebb54b-fdd1-4787-b3fd-5d1247478e42/00000545.png)
+
+Click here to test out your API.
+
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/0deb803e-9235-4833-bf71-594b768ce307/00000546.png)
+
+Click to try out a POST operation that adds a new record (model instance).
+
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/124794d6-4037-490a-a24c-2ca43ffb668e/00000549.png)
+
+Click to generate some dummy data.
+
+Click to call the operation.  If you see an error message, then click the link to open a new browser window,  accept the certificate, and try again.
+
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/5faa9bff-ffeb-4e62-8296-5014ed682c32/00000550.png)
+
+Now add a record and then query/GET.
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/2efabfff-dd38-42eb-9316-c918fb6e84b0/00000527.png)
 
