@@ -6,7 +6,7 @@
 - **Tutorials** - To get you started quickly, we'll lead you step-by-step through some of the key things you can do with API Designer.
 - **Developer Community** - _Text TBD_
 - **Product Documentation** - The documentation has all the information you need to use API Connect.
-- **Forum** - Discuss API Connect with other others who are using it on [developerWorks Answers](https://developer.ibm.com/answers/smartspace/apiconnect/).
+- **Forum** - Discuss API Connect on [developerWorks Answers](https://developer.ibm.com/answers/smartspace/apiconnect/) with other others using it.
 - **Support** - If you are an IBM customer, see the [IBM Support Portal](http://www-01.ibm.com/support/docview.wss?uid=swg21593214) for technical support.
 
 ## Tutorials
