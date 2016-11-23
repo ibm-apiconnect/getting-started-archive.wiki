@@ -1,6 +1,6 @@
 ## Help
 
-- Live Help - Ask questions to a live support technician.
+- Live Help - Chat with a live support technician.
 - Tutorials - To get you started quickly, we'll lead you step-by-step through some of the key things you can do with API Designer.
 - Developer Community - _Text TBD_
 - Product Documentation - The documentation has all the information you need to use API Connect.
