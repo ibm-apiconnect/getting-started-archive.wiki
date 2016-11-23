@@ -124,23 +124,19 @@ Click to try out a POST operation that adds a new record (model instance).
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/124794d6-4037-490a-a24c-2ca43ffb668e/00000549.png)
 
-Click to generate some dummy data.
+Scroll down and click **Generate** to generate some dummy data.
 
-Click to call the operation.  If you see an error message, then click the link to open a new browser window,  accept the certificate, and try again.
+Click **Call Operation** to call the POST operation.  If you see an error message, then click the link to open a new browser window,  accept the certificate, and try again.
 
-![](http://content.screencast.com/users/RandMck/folders/Jing/media/5faa9bff-ffeb-4e62-8296-5014ed682c32/00000550.png)
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/d1fe5977-d80a-4a2b-9919-801bffdacf87/00000553.png)
 
-Now add a record and then query/GET.
+Click to try out a query/GET operation to retrieve the record you just added.
 
-![](http://content.screencast.com/users/RandMck/folders/Jing/media/2efabfff-dd38-42eb-9316-c918fb6e84b0/00000527.png)
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/3cc0f0dd-2177-4b77-ae92-7198b1f805c1/00000551.png)
 
-Call POST operation to add a record.
+Scroll down and click to call the operation.
 
-![](http://content.screencast.com/users/RandMck/folders/Jing/media/cb24d286-4da8-4c4a-ad75-391c36bef93e/00000529.png)
-
-Call GET operation to retrieve the records.
-
-![](http://content.screencast.com/users/RandMck/folders/Jing/media/4c645cd5-4594-4861-a712-8f525d99ce51/00000532.png)
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/17c04db8-a06f-4bb7-9899-a1517fd6855a/00000552.png)
 
 After clicking **Call Operation**, scroll down to see the results.
 
