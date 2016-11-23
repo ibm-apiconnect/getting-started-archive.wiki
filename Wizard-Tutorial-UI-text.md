@@ -11,12 +11,12 @@
 
 ### Creating an API proxy
 
-See [[Creating an API proxy]].
+See [[Creating an API proxy]] - NOTE: Not done yet.
 
 ### Creating a microservice
 
-See [[Creating a microservice]].
+See [[Creating a microservice]] - In progress.
 
 ### Organizing APIs
 
-See [[Organizing APIs]].
+See [[Organizing APIs]] - NOTE: Not done yet.
