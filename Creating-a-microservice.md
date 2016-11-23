@@ -81,17 +81,22 @@ Connect the model to the data source you just created, "gs-datasource" or the na
 
 ### Add properties to the model
 
-Click to add some properties to your model.
+Click to add a new property to your model.
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/c0c562ac-e653-4d81-8ff3-4a457f9f9719/00000524.png)
 
-Add "name" (required) and "city" properties.  
+For **Property Name**, type "name" and select **Required**, which means it must always have a value.
+For **Type**, select **string**.
+
+Click to add another property.
+
+![](http://content.screencast.com/users/RandMck/folders/Jing/media/c0c562ac-e653-4d81-8ff3-4a457f9f9719/00000524.png)
+
+For **Property Name**, type "city".  For **Type**, select **string**. 
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/ceebcc3e-7abd-4069-bb9d-e0a403e1a45e/00000525.png)
 
-Be sure to save your changes to the model.
-
-Save.
+Be sure to save your changes to the model!
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/6e76b578-cb57-416c-a326-02995548d6d5/00000526.png)
 
