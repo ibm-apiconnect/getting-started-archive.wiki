@@ -106,11 +106,13 @@ Click to return to the Models view.
 
 ### Run the project and try out your API
 
-Click to run the app.
+Click to run the project.
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/cec33edf-0a9f-4a06-b727-b6975dfcca0e/00000544.png)
 
-API Designer runs your application project and the Micro gateway locally.  
+API Designer runs your LoopBack project (application) and the Micro gateway locally.  
+
+> NOTE: Although "app" has a specific meaning in APIC context, the UI does refer to the LoopBack project as an "Application" in the bottom "run controls" bar.
 
 To see the live logs, click here.
 
