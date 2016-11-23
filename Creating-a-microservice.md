@@ -1,3 +1,11 @@
+This tutorial has three parts:
+
+- Creating your first microservice
+- Orchestrating SOAP services with LoopBack (TBD)
+- Publishing your API to Bluemix (TBD)
+
+## Creating your first microservice
+
 - **[Create a new project](#create-a-new-project)**
 <br/>A LoopBack project (or "LoopBack app") is a Node.js application that automatically comes with a REST API.  It consists of models, data sources, and you can extend it further by adding Node.js application logic.  For more information see [LoopBack documentation](http://loopback.io/doc/en/lb2/).
 - **[Create a new data source](#create-a-new-data-source)**
