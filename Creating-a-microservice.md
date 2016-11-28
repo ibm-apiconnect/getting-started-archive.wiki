@@ -71,6 +71,9 @@ Click to return to the Data Sources view.
 
 ### Create a new model
 
+A LoopBack model represents a back-end data structure such as a database table.
+A model is a JavaScript object with both Node and REST APIs.
+
 Click to display the Models view.
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/98208e17-d3e5-4edb-9ccd-eda6006c05b5/00000540.png)
