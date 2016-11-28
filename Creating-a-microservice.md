@@ -20,7 +20,7 @@ A model is a JavaScript object with both Node and REST APIs.
 
 ### Create a new project
 
-A LoopBack project is a quick way to implement a microservice with Node.js.
+A LoopBack project (or "LoopBack app") is a Node.js application that automatically comes with a REST API.  It consists of models, data sources, and you can extend it further by adding Node.js application logic.  For more information see [LoopBack documentation](http://loopback.io/doc/en/lb2/).
 
 **NOTE**: You need to have internet access to follow this tutorial.
 
@@ -49,7 +49,7 @@ API Designer will create a new LoopBack project for you.  It may take a little w
 
 ### Create a new data source
 
-A data source connects your microservice to a back-end data store such as a database, a SOAP service, or REST API.
+A data source connects your microservice to a back-end data store such as a database, a SOAP service, or REST API.  A project may have any number of data sources.
 
 Click here to display all your data sources.  Of course, if you haven't created any data sources yet, you won't see any!
 
