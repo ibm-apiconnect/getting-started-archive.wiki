@@ -92,6 +92,8 @@ Connect the model to the data source you just created, "gs-datasource" or the na
 
 ### Add properties to the model
 
+A model has one or more properties that represent data fields or records.
+
 Click to add a new property to your model.
 
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/c0c562ac-e653-4d81-8ff3-4a457f9f9719/00000524.png)
@@ -116,6 +118,8 @@ Click to return to the Models view.
 ![](http://content.screencast.com/users/RandMck/folders/Jing/media/ecf0cf9a-ea78-4c69-bbb4-d090eda558b6/00000543.png)
 
 ### Run the project and try out your API
+
+You can run your project right in the API Designer and access it via the Micro Gateway.
 
 Click to run the project.
 
